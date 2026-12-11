@@ -1,7 +1,7 @@
 {
-  "version": "4.9.29",
-  "date": "2026-12-08",
-  "url": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.29/Kobi-Setup.exe",
+  "version": "4.9.30",
+  "date": "2026-12-11",
+  "url": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.30/Kobi-Setup.exe",
   "macVersion": "4.9.29",
   "urlMacArm64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.29/Kobi-Mac-arm64.dmg",
   "urlMacX64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.29/Kobi-Mac-x64.dmg",
@@ -9,13 +9,11 @@
   "linuxVersion": "4.9.29",
   "urlLinux": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.29/Kobi-Linux.AppImage",
   "notes": [
-    "Otimizar PC › nova Otimização Profunda (Windows): apaga arquivos inúteis, tira propagandas e rastreamento e deixa os serviços do Windows mais leves, com ponto de restauração antes. Tela de escolha nova, em cartões, e a janela agora cabe em telas pequenas.",
-    "Otimizar PC: o nome do plano de energia (Desempenho Máximo) e os nomes de programas com acento aparecem certos.",
-    "Início: o quadro do Clima (com o botão de trocar a cidade) agora aparece com a janela de qualquer tamanho, não só em tela cheia.",
-    "Novo Modo J.A.R.V.I.S. (no lugar do modo imersivo): tela cheia com um orbe 3D que reage à sua voz, painéis do PC e da agenda, bom dia com clima, notícias e cotações, e conversa por voz ou digitando. Exclusivo de quem tem a voz do J.A.R.V.I.S. Diga \"ativa o modo Jarvis\".",
-    "Comandos de voz com atalho (Windows; Voz › Avançado, desligado por padrão): você fala uma frase, como \"Ei Jarvis\", e o Kobi aperta o atalho de teclado que você escolher — serve para câmera, OBS, jogos e qualquer programa com atalho.",
-    "Volume por programa pela voz (Windows): \"abaixa o som do Chrome\", \"volume do Spotify em 40\". E \"volume da música\" agora mexe só no que está tocando, não no volume do PC.",
-    "Play, pausa e próxima no YouTube aberto no navegador, e a capa do Spotify sempre certa.",
-    "Chamar o assistente pelo nome ficou mais fácil (até no meio da frase) e o sininho ficou mais suave."
+    "Frases personalizadas (Funções): escolha uma palavra, como \"abacate\", e a frase que o Kobi responde. Digite a frase (com a voz do J.A.R.V.I.S. ela é gravada uma vez só e fica no PC) ou grave com a sua voz. Vale a palavra sozinha ou no meio de qualquer frase, e ele responde na hora, sem esperar a IA.",
+    "Novo rosto Minimalista para o Kobi (Meu Kobi › Rosto), além do Clássico.",
+    "Entalho com tela nova para personalizar: prévia ao vivo, animações de quando ele desce para ouvir e sons novos de chamado (Sino, Cristal e outros). Passe o mouse para ver cada uma antes de escolher.",
+    "Música na ilha: animação ao trocar de música, e \"próxima\" ou \"pausa\" pela voz vão direto para a pílula da música, sem a ilha sumir e voltar.",
+    "Nova voz grátis Antonio, no estilo J.A.R.V.I.S. (precisa de internet), também no Mac.",
+    "Comandos de música pela voz entendem melhor (\"dá play\", \"pausa\", \"passa\"), e o Ensinar ganhou \"Gravar voz\": fale o pedido 3 vezes e ele aprende o seu jeito de falar."
   ]
 }
