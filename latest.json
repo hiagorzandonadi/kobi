@@ -2,12 +2,12 @@
   "version": "4.9.32",
   "date": "2026-12-12",
   "url": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.32/Kobi-Setup.exe",
-  "macVersion": "4.9.31",
-  "urlMacArm64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.31/Kobi-Mac-arm64.dmg",
-  "urlMacX64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.31/Kobi-Mac-x64.dmg",
+  "macVersion": "4.9.32",
+  "urlMacArm64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.32/Kobi-Mac-arm64.dmg",
+  "urlMacX64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.32/Kobi-Mac-x64.dmg",
   "page": "https://hiagorzandonadi.github.io/kobi/",
-  "linuxVersion": "4.9.31",
-  "urlLinux": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.31/Kobi-Linux.AppImage",
+  "linuxVersion": "4.9.32",
+  "urlLinux": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.32/Kobi-Linux.AppImage",
   "notes": [
     "Torneios nos Jogos do Kobi: nova aba Torneios, com prêmio, contagem regressiva até o fim, inscrição grátis e o Top 10 do torneio. Quando tem torneio rolando, aparece um banner no topo de Jogos.",
     "No fim da partida aparece também a sua posição no torneio."
