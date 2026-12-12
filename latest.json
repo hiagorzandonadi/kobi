@@ -1,19 +1,19 @@
 {
-  "version": "4.9.30",
-  "date": "2026-12-11",
-  "url": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.30/Kobi-Setup.exe",
-  "macVersion": "4.9.30",
-  "urlMacArm64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.30/Kobi-Mac-arm64.dmg",
-  "urlMacX64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.30/Kobi-Mac-x64.dmg",
+  "version": "4.9.31",
+  "date": "2026-12-12",
+  "url": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.31/Kobi-Setup.exe",
+  "macVersion": "4.9.31",
+  "urlMacArm64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.31/Kobi-Mac-arm64.dmg",
+  "urlMacX64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.31/Kobi-Mac-x64.dmg",
   "page": "https://hiagorzandonadi.github.io/kobi/",
-  "linuxVersion": "4.9.30",
-  "urlLinux": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.30/Kobi-Linux.AppImage",
+  "linuxVersion": "4.9.31",
+  "urlLinux": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.31/Kobi-Linux.AppImage",
   "notes": [
-    "Frases personalizadas (Funções): escolha uma palavra, como \"abacate\", e a frase que o Kobi responde. Digite a frase (com a voz do J.A.R.V.I.S. ela é gravada uma vez só e fica no PC) ou grave com a sua voz. Vale a palavra sozinha ou no meio de qualquer frase, e ele responde na hora, sem esperar a IA.",
-    "Novo rosto Minimalista para o Kobi (Meu Kobi › Rosto), além do Clássico.",
-    "Entalho com tela nova para personalizar: prévia ao vivo, animações de quando ele desce para ouvir e sons novos de chamado (Sino, Cristal e outros). Passe o mouse para ver cada uma antes de escolher.",
-    "Música na ilha: animação ao trocar de música, e \"próxima\" ou \"pausa\" pela voz vão direto para a pílula da música, sem a ilha sumir e voltar.",
-    "Nova voz grátis Antonio, no estilo J.A.R.V.I.S. (precisa de internet), também no Mac.",
-    "Comandos de música pela voz entendem melhor (\"dá play\", \"pausa\", \"passa\"), e o Ensinar ganhou \"Gravar voz\": fale o pedido 3 vezes e ele aprende o seu jeito de falar."
+    "Novos Jogos do Kobi (Configurações › Jogos do Kobi): Fuga do Kobi, em que ele vira um monstro e quer te pegar, e Kobi Voador. Recorde em segundos e ranking online da semana e geral, com a roupinha de cada jogador e apelido único.",
+    "Ganhe moedas jogando e use na Lojinha nova, agora para todos: roupas, chapéus, peles e caixas surpresa. O que você compra cai direto no seu Kobi, e a caixa surpresa gira na hora. Moedas também por Pix ou cartão (Mercado Pago).",
+    "Meu Kobi com sub-abas Visual, Inventário e Jeito de ser, e botão \"Recarregar compras\".",
+    "WhatsApp dentro do Kobi (Windows): suas conversas numa aba, com resposta sugerida pela IA e transcrição de mensagem de voz.",
+    "Lembrete com prioridade máxima: o alarme apita sem parar até você clicar, com opção de cobrir a tela inteira.",
+    "Microfone: se o microfone escolhido estiver mudo, o Kobi passa sozinho para um que funciona. E ligar o Relógio no Entalho não desliga mais o Timer e a Música."
   ]
 }
