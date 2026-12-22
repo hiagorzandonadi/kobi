@@ -6,8 +6,8 @@
   "urlMacArm64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.36/Kobi-Mac-arm64.dmg",
   "urlMacX64": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.36/Kobi-Mac-x64.dmg",
   "page": "https://hiagorzandonadi.github.io/kobi/",
-  "linuxVersion": "4.9.35",
-  "urlLinux": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.35/Kobi-Linux.AppImage",
+  "linuxVersion": "4.9.36",
+  "urlLinux": "https://github.com/hiagorzandonadi/kobi/releases/download/v4.9.36/Kobi-Linux.AppImage",
   "notes": [
     "Novo: Modo Espião (aba própria, embaixo de Música). Quando você sai da frente do PC, o Kobi esconde a barra de tarefas e os ícones (no Windows); quando você volta, aparece o Face ID, ele reconhece seu rosto e devolve tudo. Vem desligado; você liga se quiser.",
     "Corrigido: a voz J.A.R.V.I.S. 2.0 (e as outras vozes do PC) não saía em alguns computadores. O Kobi agora confere o motor de voz e conserta sozinho se ele ficou pela metade.",
